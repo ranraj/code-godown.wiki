@@ -7,9 +7,9 @@ Start the glassfish server
 
 It starts the default domain, If you wish to create own domain , below command would helps,
 
-`asadmin create-domain domain2
+`asadmin create-domain domain2`
 
-asadmin start-domain domain2`
+`asadmin start-domain domain2`
 
 Access the server using 
 
